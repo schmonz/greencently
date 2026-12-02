@@ -4,7 +4,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     jacoco
     id("io.github.ben-manes.versions") version "0.67.0"
     id("io.gitlab.arturbosch.detekt") version "1.23.8" apply false
